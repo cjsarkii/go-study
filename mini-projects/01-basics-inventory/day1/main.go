@@ -31,7 +31,7 @@ func main() {
 	var inputOption string
 	var inputName string
 	var inputCount int
-	restockResult := false
+	// restockResult := false
 
 	for {
 		fmt.Print("원하는 작업을 입력하세요(exit입력시 종료): ")
@@ -50,7 +50,7 @@ func main() {
 		case command[1]:
 			fmt.Print("[입고/신규등록] >>> 물품의 이름과 수량을 입력해주세요: ")
 			fmt.Scan(&inputName, &inputCount)
-			restockResult = restock(inventory, inputName, inputCount)
+			// restockResult = restock(inventory, inputName, inputCount)
 		case command[2]:
 
 		case command[3]:
@@ -71,6 +71,6 @@ func checkStock(inv map[string]int, item string) {
 	fmt.Println("제품이 없습니다.\n")
 }
 
-func restock(inv map[string]int, item string, qty int) bool {
+// func restock(inv map[string]int, item string, qty int) bool {
 
-}
+// }

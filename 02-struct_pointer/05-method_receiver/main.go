@@ -75,7 +75,7 @@ func main() {
 		fmt.Println("에러:", reason)
 	} else {
 		// 여기서 emptyAcc.Balance에 노란색 밑줄 뜨는건 단순 경고인가??
-		fmt.Println(emptyAcc.Balance)
+		// fmt.Println(emptyAcc.Balance)
 	}
 
 	// 아니 그리고 뭔가 허전하다 했더니 go는 c처럼 마지막에 main끝나는 지점에서 return 0(SUCCESS_ 어..?? stdlib.h에 있던 매크로상수 이름 뭐였더라?? 기억이안나네..)
